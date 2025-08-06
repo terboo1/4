@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/6rb</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://i.pinimg.com/originals/51/ae/a3/51aea3393b8234a1e69d8713a0a58bc3.gif') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #ff0000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+        .image-container img {
+            width: 750px; 
+            height: auto;
+            border: 2px solid #ff0000; 
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 255, 0.7); 
+        }
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #ff0000; 
+            text-shadow: 0px 0px 15px #ff0000, 0px 0px 15px #ff0000, 0px 0px 25px #ff0000; 
+            letter-spacing: 4.5px; 
+            white-space: pre-wrap;
+        }
+        .text {
+            margin-top: 20px;
+            font-size: 3em; 
+            color: #ff0000; 
+            text-shadow: 0px 0px 8px #ff0000, 0px 0px 15px #ff0000, 0px 0px 25px #ff0000; 
+            letter-spacing: 4.5px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="https://cdn.discordapp.com/attachments/1300112300816208043/1402501278944464966/9k.png?ex=6894249a&is=6892d31a&hm=1ecd4161138ec0a976eb4e6518a39f2592d7424fd301d67e5689d9b300764a75&">
+    </div>
+    <audio autoplay loop>
+        <source src="https://cdn.discordapp.com/attachments/1300112300816208043/1402505066375811143/3d462a90fe32a097.mp3?ex=68942821&is=6892d6a1&hm=44234dcda7967226211a4e242b44dcde9376919557baac9cb7ad697b5b08cd14&" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <div class="info" id="ip-info">
+        <strong>افضل <span id="ip"></span></strong><br>
+        <span><strong>سيرفر</strong> <span id="ف"></span></span><br>
+        <span><strong>في</strong> <span id="region"></span></span><br>
+        <span><strong>تاريخ</strong> <span id="country"></span></span><br>
+        <span><strong>الفايييفف امم</strong> <span id="loc"></span></span><br>
+        <span><strong>اسفف </strong> <span id="org"></span></span><br>
+        <span><strong>على الازعااج</strong> <span id="timezone"></span></span>
+        </div>
+        <div class="text">___discord.gg/6rb</div>
+
+    <script>
+         fetch('نارر')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+</body>
+</html>
